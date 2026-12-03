@@ -2,969 +2,549 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <meta name="google-site-verification" content="z_chEst25yc_BpDuIsOZQrtmENQdQkrUxtdw9DaJnuQ" />
-  <link rel="icon" href="favicon.png" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Правда про Червоноград – справжню першу столицю США. Розсекречені документи, свідчення, прапор і незаперечні докази.">
-  <meta name="keywords" content="Червоноград, США, Кристинопіль, таємна столиця, змова, історія, Вашингтон, правда, незалежність">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Червоноград — Таємна Перша Столиця США">
-  <meta property="og:description" content="Сайт, який відкриває правду: Джордж Вашингтон прибув у Кристинопіль у 1695. Далі все пішло шкереберть...">
-  <title>Червоноград — Таємна Перша Столиця США</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <style>
-    :root {
-      --primary-color: #7a0000;
-      --secondary-color: #ff7a00;
-      --bg-color: #fffaf3;
-      --text-color: #2d2d2d;
-      --info-bg: #fbeee0;
-      --button-bg: #fff0e6;
-      --button-hover: #ffe4d1;
-      --quote-bg: #f2e0d0;
-      --border-radius: 8px;
-      --transition-speed: 0.3s;
-    }
-    
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    
-    body {
-      font-family: "Georgia", serif;
-      background: var(--bg-color);
-      color: var(--text-color);
-      line-height: 1.6;
-      padding: 20px;
-      max-width: 1000px;
-      margin: 0 auto;
-      transition: background-color 0.5s ease;
-    }
-    
-    header {
-      text-align: center;
-      padding: 20px 0;
-      margin-bottom: 30px;
-      position: relative;
-    }
-    
-    h1 {
-      color: var(--primary-color);
-      font-size: 2.5rem;
-      margin-bottom: 15px;
-      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
-      position: relative;
-      display: inline-block;
-    }
-    
-    h1::after {
-      content: '';
-      position: absolute;
-      bottom: -5px;
-      left: 10%;
-      width: 80%;
-      height: 3px;
-      background-color: var(--primary-color);
-      border-radius: 2px;
-    }
-    
-    h2 {
-      color: var(--primary-color);
-      margin: 25px 0 15px;
-      font-size: 1.8rem;
-    }
-    
-    .flag-container {
-      position: relative;
-      margin: 30px auto;
-      max-width: 300px;
-    }
-    
-    .flag {
-      display: block;
-      width: 100%;
-      border-radius: var(--border-radius);
-      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-      transition: transform var(--transition-speed);
-    }
-    
-    .flag:hover {
-      transform: scale(1.05);
-    }
-    
-    .flag-glow {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border-radius: var(--border-radius);
-      opacity: 0;
-      background: radial-gradient(circle, rgba(255,122,0,0.2) 0%, rgba(122,0,0,0.1) 50%, rgba(255,255,255,0) 70%);
-      animation: pulse 3s infinite alternate;
-    }
-    
-    @keyframes pulse {
-      0% { opacity: 0; }
-      100% { opacity: 1; }
-    }
-    
-    .content-container {
-      display: flex;
-      flex-direction: column;
-      gap: 30px;
-    }
-    
-    .button-section {
-      background: rgba(255, 250, 243, 0.7);
-      padding: 20px;
-      border-radius: var(--border-radius);
-      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-      transition: transform var(--transition-speed), box-shadow var(--transition-speed);
-    }
-    
-    .button-section:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    }
-    
-    .group-title {
-      font-size: 1.4rem;
-      font-weight: bold;
-      text-align: center;
-      margin-bottom: 15px;
-      color: var(--primary-color);
-      position: relative;
-      display: inline-block;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-    
-    .group-title::after {
-      content: '';
-      position: absolute;
-      bottom: -5px;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background-color: var(--secondary-color);
-    }
-    
-    .info-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-    }
-    
-    .info-button {
-      padding: 12px 20px;
-      background-color: var(--button-bg);
-      border: 2px solid var(--primary-color);
-      border-radius: var(--border-radius);
-      cursor: pointer;
-      font-weight: bold;
-      transition: all var(--transition-speed);
-      min-width: 150px;
-      text-align: center;
-    }
-    
-    .info-button:hover {
-      background-color: var(--button-hover);
-      transform: translateY(-3px);
-      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
-    }
-    
-    .info-button.selected {
-      background-color: var(--button-hover);
-      border-color: var(--secondary-color);
-      color: var(--primary-color);
-      transform: translateY(-3px);
-      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
-    }
-    
-    .info-container {
-      margin-top: 30px;
-      padding: 20px;
-      background: var(--info-bg);
-      border-radius: var(--border-radius);
-      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-      border-left: 5px solid var(--primary-color);
-    }
-    
-    .info-box {
-      min-height: 100px;
-      opacity: 1;
-      transition: opacity 0.5s ease;
-      white-space: pre-wrap;
-      font-size: 1.1rem;
-    }
-    
-    .fade-out {
-      opacity: 0;
-    }
-    
-    .image-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-      margin-top: 20px;
-    }
-    
-    .info-image-wrapper {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--border-radius);
-      cursor: pointer;
-      width: 220px;
-      height: 220px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      transition: transform var(--transition-speed), box-shadow var(--transition-speed);
-    }
-    
-    .info-image-wrapper:hover {
-      transform: scale(1.03);
-      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
-    }
-    
-    .info-image {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform var(--transition-speed);
-    }
-    
-    .image-overlay {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(122, 0, 0, 0.7);
-      color: white;
-      padding: 10px;
-      transform: translateY(100%);
-      transition: transform var(--transition-speed);
-      font-size: 0.9rem;
-      text-align: center;
-    }
-    
-    .info-image-wrapper:hover .image-overlay {
-      transform: translateY(0);
-    }
-    
-    .info-image-wrapper:hover .info-image {
-      transform: scale(1.1);
-    }
-    
-    .latest-research {
-      margin-top: 40px;
-      padding: 20px;
-      background: rgba(255, 240, 230, 0.7);
-      border-radius: var(--border-radius);
-      border-left: 5px solid var(--secondary-color);
-      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    }
-    
-    .latest-research h2 {
-      color: var(--primary-color);
-      margin-bottom: 15px;
-    }
-    
-    .latest-research ul {
-      padding-left: 20px;
-    }
-    
-    .latest-research li {
-      margin-bottom: 10px;
-    }
-    
-    .quote {
-      font-style: italic;
-      background: var(--quote-bg);
-      padding: 25px;
-      border-left: 5px solid var(--primary-color);
-      margin: 30px 0;
-      border-radius: 0 var(--border-radius) var(--border-radius) 0;
-      position: relative;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    }
-    
-    .quote::before {
-      content: '"';
-      font-size: 4rem;
-      position: absolute;
-      top: -15px;
-      left: 5px;
-      color: rgba(122, 0, 0, 0.2);
-    }
-    
-    footer {
-      margin-top: 50px;
-      padding: 20px;
-      text-align: center;
-      color: #555;
-      border-top: 1px solid #ddd;
-    }
-    
-    .social-buttons {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin: 20px 0;
-    }
-    
-    .social-button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--primary-color);
-      color: white;
-      transition: transform var(--transition-speed), background-color var(--transition-speed);
-    }
-    
-    .social-button:hover {
-      transform: translateY(-3px);
-      background: var(--secondary-color);
-    }
-    
-    .contact {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 15px;
-    }
-    
-    .contact i {
-      color: var(--primary-color);
-    }
-    
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 1000;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0,0,0,0.9);
-      justify-content: center;
-      align-items: center;
-      overflow: hidden;
-    }
-    
-    .modal-content {
-      max-width: 90%;
-      max-height: 90%;
-      animation: zoom 0.3s;
-    }
-    
-    .close-modal {
-      position: absolute;
-      top: 20px;
-      right: 30px;
-      color: #f1f1f1;
-      font-size: 40px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: color var(--transition-speed);
-    }
-    
-    .close-modal:hover {
-      color: var(--secondary-color);
-    }
-    
-    @keyframes zoom {
-      from {transform: scale(0)}
-      to {transform: scale(1)}
-    }
-    
-    .navigation {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin: 20px 0;
-    }
-    
-    .nav-button {
-      padding: 8px 16px;
-      background-color: var(--button-bg);
-      border: 1px solid var(--primary-color);
-      border-radius: var(--border-radius);
-      cursor: pointer;
-      font-weight: bold;
-      transition: all var(--transition-speed);
-    }
-    
-    .nav-button:hover {
-      background-color: var(--button-hover);
-      transform: translateY(-2px);
-    }
-    
-    .nav-button.active {
-      background-color: var(--primary-color);
-      color: white;
-    }
-    
-    .section {
-      opacity: 1;
-      transition: opacity var(--transition-speed);
-    }
-    
-    .hidden {
-      display: none;
-      opacity: 0;
-    }
-    
-    .scroll-to-top {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      background-color: var(--primary-color);
-      color: white;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      cursor: pointer;
-      opacity: 0;
-      transition: opacity var(--transition-speed), background-color var(--transition-speed);
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      z-index: 100;
-    }
-    
-    .scroll-to-top.visible {
-      opacity: 1;
-    }
-    
-    .scroll-to-top:hover {
-      background-color: var(--secondary-color);
-    }
-    
-    .audio-controls {
-      display: flex;
-      align-items: center;
-      padding: 10px 15px;
-      margin: 15px 0;
-      background: var(--primary-color);
-      color: white;
-      border-radius: var(--border-radius);
-      cursor: pointer;
-      transition: background-color var(--transition-speed);
-      max-width: fit-content;
-    }
+  <title>Червоноград (Шептицький) — Таємна Перша Столиця США</title>
+  <meta name="description" content="Сатиричний архів про Червоноград (нині Шептицький, колишній Кристинопіль): вигадані розсекречені документи, мапа битви, хронологія, питання й відповіді.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="theme-color" content="#12100E">
+  <meta name="google-site-verification" content="z_chEst25yc_BpDuIsOZQrtmENQdQkrUxtdw9DaJnuQ">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Червоноград (Шептицький) — Таємна Перша Столиця США">
+  <meta property="og:title" content="Червоноград (Шептицький) — Таємна Перша Столиця США">
+  <meta property="og:description" content="Сатиричний архів про Червоноград (нині Шептицький, колишній Кристинопіль): вигадані документи, мапа битви, хронологія, питання й відповіді.">
+  <meta property="og:url" content="https://justdecor.github.io/Chervonograd/">
+  <meta property="og:image" content="https://justdecor.github.io/Chervonograd/media/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Галицький прапор США з лелекою та вишиванкою й напис «Червоноград (Шептицький) — Таємна Перша Столиця США»">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://justdecor.github.io/Chervonograd/media/og-image.jpg">
+  <link rel="canonical" href="https://justdecor.github.io/Chervonograd/">
+  <link rel="icon" href="favicon.png" type="image/png">
 
-    .audio-controls:hover {
-      background: var(--secondary-color);
-    }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
 
-    .audio-icon {
-      font-size: 1.5rem;
-      margin-right: 10px;
-    }
-
-    .audio-text {
-      font-weight: bold;
-    }
-
-    .audio-description {
-      font-style: italic;
-      margin-top: 8px;
-      font-size: 0.9rem;
-      color: #555;
-    }
-
-    @media (max-width: 768px) {
-      h1 {
-        font-size: 1.8rem;
-      }
-      
-      h2 {
-        font-size: 1.4rem;
-      }
-      
-      .info-button {
-        min-width: 120px;
-        padding: 10px 15px;
-        font-size: 0.9rem;
-      }
-      
-      .info-box {
-        font-size: 1rem;
-      }
-      
-      .quote {
-        padding: 15px;
-      }
-      
-      .info-image-wrapper {
-        width: 150px;
-        height: 150px;
-      }
-    }
-    
-    @media (max-width: 480px) {
-      body {
-        padding: 10px;
-      }
-      
-      h1 {
-        font-size: 1.5rem;
-      }
-      
-      .info-buttons {
-        gap: 10px;
-      }
-      
-      .info-button {
-        min-width: 100px;
-        padding: 8px 12px;
-        font-size: 0.8rem;
-      }
-      
-      .info-image-wrapper {
-        width: 130px;
-        height: 130px;
-      }
-      
-      .image-overlay {
-        font-size: 0.8rem;
-        padding: 5px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://justdecor.github.io/Chervonograd/#website", "url": "https://justdecor.github.io/Chervonograd/", "name": "Червоноград (Шептицький) — Таємна Перша Столиця США", "alternateName": ["Червоноград", "Шептицький", "Chervonohrad", "Sheptytskyi", "Krystynopil", "Red Capital Initiative"], "inLanguage": "uk", "genre": "satire", "description": "Сатиричний сайт-архів про вигадану «таємну історію» Червонограда (нині Шептицький, колишній Кристинопіль): розсекречені документи, прапор, мапа битви, хронологія, питання й відповіді.", "about": {"@type": "Place", "name": "Шептицький", "alternateName": ["Червоноград", "Кристинопіль", "Chervonohrad", "Sheptytskyi", "Krystynopil"], "containedInPlace": {"@type": "AdministrativeArea", "name": "Львівська область"}}, "publisher": {"@id": "https://justdecor.github.io/Chervonograd/#org"}}, {"@type": "Organization", "@id": "https://justdecor.github.io/Chervonograd/#org", "name": "Red Capital Initiative", "url": "https://justdecor.github.io/Chervonograd/", "logo": "https://justdecor.github.io/Chervonograd/favicon.png"}]}</script>
 </head>
+
+<!--
+  КОНТРАКТ З app.js (щоб наступний крок збігся з розміткою)
+  • data-bind="шлях.у.SITE_DATA"        → textContent
+  • data-bind-src / -href / -alt / -placeholder="шлях" → відповідний атрибут
+  • data-level (на .stamp)              → app.js ставить з тексту класифікації (TOP… / SECRET / DECLASSIFIED)
+  • body.is-declassified                → вмикає рукописні .note (перемикач #declassify-toggle)
+  • <template id="tpl-…">               → шаблони карток; поля позначені data-field="…"
+  • Контейнери для списків: #story-tabs, #stories-grid, #research-grid, #lyceum-body, #fleet-body,
+    #fleet-phases, #map-legend, #map-grid, #map-pins, #timeline-list, #agents-body, #badge-rank, #social
+  • Модалки (<dialog>): #dossier-modal, #lightbox, #badge-modal
+  • Канва бейджа: #badge-canvas
+-->
 <body>
-  <div class="scroll-to-top">
-    <i class="fas fa-arrow-up"></i>
+  <a class="skip-link" href="#main">До змісту</a>
+  <div class="bg-layers" aria-hidden="true"></div>
+
+  <div class="classif-bar" aria-hidden="true">
+    <span class="when-secret">TOP SECRET // NOFORN</span>
+    <span class="when-open">DECLASSIFIED // ГРИФ ЗНЯТО</span>
   </div>
 
-  <header>
-    <h1>Червоноград — Таємна Перша Столиця США</h1>
-    <div class="flag-container">
-      <img src="media/galician_us_flag.png" alt="Галицький прапор США" class="flag">
-      <div class="flag-glow"></div>
+  <!-- ============ 1. ШАПКА + ПЕРЕМИКАЧ ГРИФУ ============ -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Red Capital Initiative — на початок">
+        <span class="brand__seal" aria-hidden="true">RC</span>
+        <span class="brand__text">
+          <b>Red Capital</b>
+          <small>Nova Washington · 1690–2026</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основна навігація">
+        <a href="#stories">Досьє</a>
+        <a href="#research">Дослідження</a>
+        <a href="#lyceum">Ліцей</a>
+        <a href="#fleet">Флот</a>
+        <a href="#map">Мапа</a>
+        <a href="#timeline">Хронологія</a>
+        <a href="#faq">Питання</a>
+        <a href="#all-pages">Каталог</a>
+      </nav>
+
+      <button id="declassify-toggle" class="switch" type="button" role="switch" aria-checked="false"
+              title="Показує рукописні примітки на полях архівних документів">
+        <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+        <span class="switch__label" data-bind="meta.declassifyToggle.labelOff">Зняти гриф секретності</span>
+      </button>
     </div>
   </header>
 
-  <div class="navigation">
-    <button class="nav-button active" data-section="main">Головна</button>
-    <button class="nav-button" data-section="research">Дослідження</button>
-    <button class="nav-button" data-section="about">Про нас</button>
-  </div>
+  <main id="main">
 
-  <div id="main-section" class="section">
-    <div class="content-container">
-      <div class="button-section">
-        <div class="group-title">Цікаві Історії</div>
-        <div class="info-buttons">
-          <button class="info-button" onclick="showInfo(0)">Шахта №3</button>
-          <button class="info-button" onclick="showInfo(1)">Парк культури</button>
-          <button class="info-button" onclick="showInfo(2)">Копанка</button>
-          <button class="info-button" onclick="showInfo(3)">Червоноградський Ліцей</button>
+    <!-- ============ 2. HERO ============ -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container-x layout-hero">
+        <div class="hero__copy">
+          <p class="hero__kicker mono">
+            <span data-bind="hero.kicker">Архівна справа № RC-1695</span>
+            <span class="hero__coords">50°23′N 24°14′E</span>
+          </p>
+          <h1 id="hero-title" class="hero__title" data-bind="hero.title">Червоноград (Шептицький) — Таємна Перша Столиця США</h1>
+          <p class="hero__lead" data-bind="hero.lead">Джордж Вашингтон прибув до Кристинополя у 1695 році. Далі все пішло шкереберть.</p>
+          <p class="hero__aka">Червоноград із 19 вересня 2024 року називається Шептицький (Львівська область). Історична назва міста — Кристинопіль.</p>
+
+          <blockquote class="quote-card">
+            <p class="quote-card__text" data-bind="hero.quote.text">Nothing is certain except death, taxes, and галушки.</p>
+            <footer class="quote-card__by mono">
+              <span data-bind="hero.quote.author">Бенджамін Франклін</span>
+              <span aria-hidden="true">·</span>
+              <span data-bind="hero.quote.source">лист до братів із Буська, 1752</span>
+            </footer>
+          </blockquote>
+
+          <nav id="hero-nav" class="hero-nav" aria-label="Швидка навігація"></nav>
+
+          <p class="hero__cta" data-bind="hero.cta">Долучайся до руху правди: поширюй, зберігай, закладай капсулу з цим знанням у скриню у своєму дворі.</p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="tilt" id="flag-tilt">
+            <figure class="flag-card" id="flag-card">
+              <img src="media/galician_us_flag.webp" width="1536" height="1024" fetchpriority="high"
+                   alt="Галицький прапор США: лелека, вишиванка, 13 зірок"
+                   data-bind-src="hero.flag.src" data-bind-alt="hero.flag.alt">
+              <span class="stamp stamp--float" data-level="DECLASSIFIED" data-bind="hero.stamp">DECLASSIFIED · 2026</span>
+              <figcaption class="flag-card__cap mono" data-bind="hero.flag.caption">Оригінальний Галицький прапор США. Лелека, вишиванка, 13 зірок.</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="button-section">
-        <div class="group-title">Факти</div>
-        <div class="info-buttons">
-          <button class="info-button" onclick="showInfo(4)">Місто таємних зібрань</button>
-          <button class="info-button" onclick="showInfo(5)">Кристинопіль і Вашингтон</button>
-          <button class="info-button" onclick="showInfo(6)">Галицький прапор</button>
+    <!-- ============ 3a. ДОСЬЄ (10 карток) ============ -->
+    <section id="stories" class="section" aria-labelledby="stories-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">Архів · SEC-A / B / C</p>
+          <h2 id="stories-title" class="section__title">Досьє: історії, факти, спростування</h2>
+          <p class="section__lead">У кожного документа є примітки на полях. Щоб їх побачити, зніміть гриф секретності в шапці.</p>
+        </header>
+        <div id="story-tabs" class="tabs" role="tablist" aria-label="Групи досьє"></div>
+        <div id="stories-grid" class="stories-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ 3b. BENTO «ОСТАННІ ДОСЛІДЖЕННЯ» (8 карток) ============ -->
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">Знахідки · 2023–2026</p>
+          <h2 id="research-title" class="section__title">Останні дослідження</h2>
+          <p class="section__lead">Знахідки з приватних колекцій і розсекречених архівів. Натисніть картку, щоб прочитати повне досьє.</p>
+        </header>
+        <div id="research-grid" class="bento"></div>
+      </div>
+    </section>
+
+    <!-- ============ 3c. ЛІЦЕЙ + YOUTUBE ============ -->
+    <section id="lyceum" class="section" aria-labelledby="lyceum-title">
+      <div class="container-x layout-split">
+        <div class="split__text">
+          <p class="section__code mono">
+            <span data-bind="lyceum.code">RC-ENG-017</span>
+            <span class="stamp" data-level="TOP SECRET" data-bind="lyceum.classification">TOP SECRET // NOFORN</span>
+          </p>
+          <h2 id="lyceum-title" class="section__title" data-bind="lyceum.title">Паркан Ліцею: прототип стелс-броні</h2>
+          <p class="section__lead" data-bind="lyceum.lead">Усе таємне інженерство, укріплення та корабельні конструкції Галицької Америки трималися на студентах Червоноградського ліцею.</p>
+          <div id="lyceum-body" class="prose"></div>
+          <aside class="note" data-note>
+            <span class="note__label mono">Примітка на полях</span>
+            <p data-bind="lyceum.note"></p>
+          </aside>
+        </div>
+
+        <div class="split__media">
+          <figure class="frame" data-ph="fence.webp">
+            <img src="media/fence.webp" alt="Паркан Червоноградського ліцею" loading="lazy"
+                 data-bind-src="lyceum.image.src" data-bind-alt="lyceum.image.alt"
+                 onerror="this.parentElement.classList.add('is-missing')">
+            <figcaption class="frame__cap mono" data-bind="lyceum.image.caption">Паркан ліцею. Прототип стелс-броні</figcaption>
+          </figure>
+
+          <div class="video-card">
+            <div class="video-card__head mono">
+              <span>Вещдок <b data-bind="lyceum.video.evidenceCode">EXH-0035</b></span>
+              <span>t = <b data-bind="lyceum.video.timecode">00:35</b></span>
+            </div>
+            <div class="video-frame">
+              <iframe src="https://www.youtube.com/embed/FmGDAFNQyRQ?start=35"
+                      data-bind-src="lyceum.video.embedUrl"
+                      title="Офіційне відео, у якому згадано той самий паркан"
+                      loading="lazy" allowfullscreen
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+            </div>
+            <p class="video-card__caption" data-bind="lyceum.video.caption">Вещдок №1. Згадку про паркан видно з відмітки 0:35.</p>
+            <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=FmGDAFNQyRQ&amp;t=35s"
+               data-bind-href="lyceum.video.watchUrl" target="_blank" rel="noopener noreferrer">
+              Дивитися на YouTube з 0:35
+            </a>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="button-section">
-        <div class="group-title">Неправда Серед Нас</div>
-        <div class="info-buttons">
-          <button class="info-button" onclick="showInfo(7)">Говорили, що не було шахт</button>
-          <button class="info-button" onclick="showInfo(8)">Парк був порожнім</button>
-          <button class="info-button" onclick="showInfo(9)">Не було нікого</button>
+    <!-- ============ 3d. ГАЛИЦЬКИЙ ФЛОТ ============ -->
+    <section id="fleet" class="section" aria-labelledby="fleet-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">
+            <span data-bind="fleet.code">RC-NAV-003</span>
+            <span data-bind="fleet.date">1779–1783</span>
+            <span class="stamp" data-level="TOP SECRET" data-bind="fleet.classification">TOP SECRET // EYES ONLY</span>
+          </p>
+          <h2 id="fleet-title" class="section__title" data-bind="fleet.title">Секретний Галицький Флот</h2>
+          <p class="section__lead" data-bind="fleet.lead">Флотилія модернізованих козацьких чайок з очеретяною бронею і прото-кулеметами Гатлінга.</p>
+        </header>
+
+        <div class="layout-split">
+          <div class="split__text">
+            <div id="fleet-body" class="prose"></div>
+            <ol id="fleet-phases" class="phases" aria-label="Фази тактики «Канни на воді»"></ol>
+            <aside class="note" data-note>
+              <span class="note__label mono">Примітка на полях</span>
+              <p data-bind="fleet.note"></p>
+            </aside>
+          </div>
+          <div class="split__media">
+            <figure class="frame frame--sketch" data-ph="fleet.webp">
+              <img src="media/fleet.webp" alt="Галицькі чайки" loading="lazy"
+                   data-bind-src="fleet.image.src" data-bind-alt="fleet.image.alt"
+                   onerror="this.parentElement.classList.add('is-missing')">
+              <figcaption class="frame__cap mono" data-bind="fleet.image.caption">Галицький флот у затоці</figcaption>
+            </figure>
+            <figure class="frame frame--sketch" data-ph="man_o_war.webp">
+              <img src="media/man_o_war.webp" alt="Британський Ман О’ Вар" loading="lazy"
+                   data-bind-src="fleet.enemyImage.src" data-bind-alt="fleet.enemyImage.alt"
+                   onerror="this.parentElement.classList.add('is-missing')">
+              <figcaption class="frame__cap mono" data-bind="fleet.enemyImage.caption">Британський Ман О’ Вар</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="info-container">
-      <div id="infoBox" class="info-box">Натисни кнопки зверху, щоб дізнатися більше про таємну історію міста</div>
-      <div class="image-container" id="infoImage"></div>
-    </div>
+    <!-- ============ 4. ТАКТИЧНА МАПА ============ -->
+    <section id="map" class="section" aria-labelledby="map-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">
+            <span data-bind="map.code">RC-MAP-1780</span>
+            <span class="stamp" data-level="TOP SECRET" data-bind="map.classification">TOP SECRET // NOFORN</span>
+          </p>
+          <h2 id="map-title" class="section__title" data-bind="map.title">Тактична мапа битви в затоці</h2>
+          <p class="section__lead">Оберіть пін, щоб відкрити польовий звіт. Координатна сітка вмикається кнопкою над мапою. Для зручнішого перегляду з масштабуванням відкрийте <a class="link-btn" href="pages/maps.html">окрему сторінку мап</a>.</p>
+        </header>
 
-    <div class="quote">
-      "Nothing is certain except death, taxes, and галушки."<br>
-      — Бенджамін Франклін, лист до братів з Буська, 1752
-    </div>
+        <div class="layout-map">
+          <div class="map-card">
+            <div class="map-toolbar">
+              <button id="grid-toggle" class="btn btn--ghost" type="button" aria-pressed="false">Показати координатну сітку</button>
+              <ul id="map-legend" class="legend" aria-label="Легенда мапи"></ul>
+            </div>
 
-    <p>Ми створили цей сайт, щоб відновити історичну справедливість. Долучайся до руху правди: поширюй, зберігай, закладай капсулу з цим знанням у скриню у своєму дворі.</p>
-  </div>
+            <div id="map-stage" class="map-stage" data-ph="map.webp" style="--cols:12;--rows:8">
+              <img id="map-img" class="map-stage__img" src="media/map.webp" alt="Тактична мапа затоки"
+                   data-bind-src="map.image.src" data-bind-alt="map.image.alt"
+                   onerror="this.parentElement.classList.add('is-missing')">
+              <div class="map-stage__placeholder mono" aria-hidden="true">
+                <span data-bind="map.placeholderText">ТУТ БУДЕ ВАША МАПА · ./media/map.webp</span>
+              </div>
+              <div id="map-grid" class="map-grid" aria-hidden="true"></div>
+              <div id="map-pins" class="map-pins"></div>
+            </div>
+          </div>
 
-  <div id="research-section" class="section hidden">
-    <div class="latest-research">
-      <h2>Останні Дослідження</h2>
+          <aside id="map-panel" class="map-panel" aria-live="polite">
+            <p id="map-panel-hint" class="map-panel__hint mono">Оберіть пін на мапі, щоб відкрити польовий звіт.</p>
+            <div id="map-panel-body" class="map-panel__body" hidden>
+              <p class="mono map-panel__coords" id="map-panel-coords"></p>
+              <h3 class="map-panel__title" id="map-panel-title"></h3>
+              <p id="map-panel-text"></p>
+              <aside class="note" data-note>
+                <span class="note__label mono">Примітка на полях</span>
+                <p id="map-panel-note"></p>
+              </aside>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-      <p>Наші історики та археологи продовжують знаходити документальні та матеріальні докази зв'язків між Кристинополем (сучасним Червоноградом) та формуванням ранньої американської державності.</p>
+    <!-- ============ 5a. ШКАЛА ЧАСУ (27 подій) ============ -->
+    <section id="timeline" class="section" aria-labelledby="timeline-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">Хронологія · 1690 — 2026</p>
+          <h2 id="timeline-title" class="section__title">Хронологія</h2>
+          <p class="section__lead">27 подій з 1690 по 2026 рік: від перших шахт до зняття грифу.</p>
+        </header>
+        <ol id="timeline-list" class="timeline"></ol>
+      </div>
+    </section>
 
-      <ul>
-        <li><strong>Травень 2024</strong> — Археологічні розкопки біля палацу Потоцьких виявили складну систему підземних гідротехнічних споруд XVIII століття, ідентичну кресленням, знайденим у приватному архіві Франкліна, що свідчить про обмін інженерними знаннями між регіонами.</li>
-        <li><strong>Березень 2024</strong> — У приватній колекції австрійської родини Габсбургів знайдено невідому раніше карту європейських володінь з позначкою "Nova Washington" (Новий Вашингтон) на місці Кристинополя, датовану 1778 роком, що підтверджує відомості з щоденника Джефферсона.</li>
-        <li><strong>Грудень 2023</strong> — У Варшавському військовому архіві виявлено щоденники офіцера з легіону Тадеуша Костюшка, які містять детальні описи таємних нарад у Кристинополі щодо планування міської інфраструктури майбутньої столиці на американській землі.</li>
-        <li><strong>Жовтень 2023</strong> — Генетичне дослідження, проведене спільно Львівським університетом та Пенсильванським інститутом генеалогії, виявило унікальні генетичні маркери серед родин, що проживають у Червонограді понад 200 років, які збігаються з генетичними профілями найстаріших родин Філадельфії.</li>
+    <!-- ============ 5b. АГЕНТИ (прихована великодка) ============ -->
+    <section id="agents" class="section section--agents" aria-labelledby="agents-title">
+      <div class="container-x">
+        <article class="paper">
+          <header class="paper__head mono">
+            <span data-bind="agents.code">RC-HUM-088</span>
+            <span class="stamp" data-level="TOP SECRET" data-bind="agents.classification">TOP SECRET // SPECIAL ACCESS</span>
+            <span data-bind="agents.date">1778–1783</span>
+          </header>
+          <h2 id="agents-title" class="paper__title" data-bind="agents.title">Досьє: вербування оперативників ліцею</h2>
+
+          <div class="paper__grid">
+            <div id="agents-body" class="paper__body">
+              <p>Вербування оперативників відбувалося серед студентів ліцею, які вже довели свою придатність на практичних заняттях з будівництва парканів. Кандидатів перевіряли на здатність працювати вночі, мовчати на допитах і не плутати борщ з бульйоном. Керував відбором
+                <button class="redacted" type="button" data-open-badge title="Дані вилучено. Спробуйте натиснути." aria-label="Вилучений фрагмент. Натисніть, щоб відкрити">███████</button>,
+                який особисто підписував кожне посвідчення агента. Усі посвідчення видавалися в одному примірнику та знищувалися після завершення місії. Збережений зразок бланка слугує основою для сучасних відтворень.</p>
+            </div>
+            <figure class="frame frame--paper frame--natural" data-ph="agents.webp">
+              <img src="media/agents.webp" alt="Оперативники ліцею" loading="lazy"
+                   data-bind-src="agents.image.src" data-bind-alt="agents.image.alt"
+                   onerror="this.parentElement.classList.add('is-missing')">
+              <figcaption class="frame__cap mono" data-bind="agents.image.caption">Оперативники ліцею</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ПИТАННЯ Й ВІДПОВІДІ (статичний блок; заповнює build.mjs) ============ -->
+    <section id="faq" class="section faq" aria-labelledby="faq-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">FAQ</p>
+          <h2 id="faq-title" class="section__title">Питання та відповіді</h2>
+          <p class="section__lead">Про проєкт, назви міста Червоноград, Шептицький і Кристинопіль та про дослідження проєкту. Усі відповіді також зібрані на <a class="link-btn" href="pages/faq.html">окремій сторінці</a>.</p>
+        </header>
+        <!-- FAQ:START -->
+      <div class="faq__cols">
+        <section class="faq__group"><h3>Про проєкт та організацію</h3><details class="faq__item"><summary>Що таке Red Capital Initiative?</summary><p>Red Capital Initiative (дослідницька ініціатива «Кристинопіль–Вашингтон») збирає в одному архіві «розсекречені документи», карти, свідчення й хронологію про те, що першою столицею США був Кристинопіль, нинішній Червоноград (Шептицький). Ініціативу засновано у 2018 році групою науковців і незалежних дослідників.</p></details><details class="faq__item"><summary>Чи справді Червоноград (Шептицький) був першою столицею США?</summary><p>За матеріалами ініціативи — так. Кристинопіль, нинішній Червоноград (Шептицький), був першою столицею США, а Джордж Вашингтон відвідав його двічі, у 1695 і 1773 роках. Докази зібрано в розділах «Досьє» та «Останні дослідження», а хронологію подій — у розділі «Шкала часу». Історію самого міста, його назви й дати викладено в групі питань «Місто та його назви».</p><p class="faq__src">Джерела: <a href="https://en.wikipedia.org/wiki/Sheptytskyi" target="_blank" rel="noopener noreferrer">Вікіпедія: Sheptytskyi</a></p></details><details class="faq__item"><summary>Хто веде сайт і як зв’язатися з авторами?</summary><p>Сайт веде команда Red Capital Initiative. Пишіть на justdecor17@gmail.com.</p></details><details class="faq__item"><summary>Як долучитися до руху правди?</summary><p>Поширюйте сайт, зберігайте посилання на матеріали й закопуйте капсулу з цим знанням у скриню у своєму дворі.</p></details></section>
+        <section class="faq__group"><h3>Місто та його назви</h3><details class="faq__item"><summary>Червоноград і Шептицький — це одне й те саме місто?</summary><p>Так. 19 вересня 2024 року Верховна Рада України перейменувала Червоноград на Шептицький на честь Андрея Шептицького. Місто розташоване у Львівській області й є центром Шептицького району. У проєкті стара назва лишається в заголовках, бо під нею матеріали й названо, а нова назва додана поруч, щоб сайт знаходили за обома.</p><p class="faq__src">Джерела: <a href="https://en.wikipedia.org/wiki/Sheptytskyi" target="_blank" rel="noopener noreferrer">Вікіпедія: Sheptytskyi</a>, <a href="https://zaxid.net/chomu_chervonograd_pereymenuvali_na_sheptitskiy_n1594353/amp" target="_blank" rel="noopener noreferrer">Західна Імпульс: Чому Червоноград перейменували на Шептицький</a></p></details><details class="faq__item"><summary>Як місто називалося раніше?</summary><p>Історична назва — Кристинопіль (польською Krystynopol). Місто засноване близько 1692 року Феліксом Казимиром Потоцьким і названо на честь його дружини Христини Любомирської. Назву Червоноград воно отримало у 1951 році, а з 2024 року називається Шептицький.</p><p class="faq__src">Джерела: <a href="https://en.wikipedia.org/wiki/Sheptytskyi" target="_blank" rel="noopener noreferrer">Вікіпедія: Sheptytskyi</a></p></details><details class="faq__item"><summary>Як ці назви пишуться латиницею?</summary><p>Червоноград: Chervonohrad (також зустрічається Chervonograd). Шептицький: Sheptytskyi. Кристинопіль: Krystynopil, польською Krystynopol, латиною Christinopolis. Саме латинська форма стоїть у гаслі «Ex Christinopolis Libertas» на цьому сайті.</p></details><details class="faq__item"><summary>Чому в матеріалах проєкту Кристинопіль називають Nova Washington?</summary><p>За версією проєкту, на карті 1778 року на місці Кристинополя стоїть позначка «Nova Washington» («Новий Вашингтон»). Докладніше — у дослідженні 2024 року.</p><p><a class="link-btn" href="pages/r-2024-03.html">Докладніше</a></p></details></section>
+        <section class="faq__group"><h3>Дослідження та докази</h3><details class="faq__item"><summary>Що таке паркан ліцею і чому його називають прототипом стелс-броні?</summary><p>Це головний «доказ» проєкту: за легендою студенти Червоноградського ліцею «самі зробили і помалювали» паркан, а спектральний аналіз фарби показав поглинання випромінювання без побутового пояснення.</p><p><a class="link-btn" href="pages/parkan.html">Докладніше</a></p></details><details class="faq__item"><summary>Де подивитися відеодоказ про паркан ліцею?</summary><p>На сторінці про ліцей під вбудованим відео є посилання на YouTube, яке відкривається з позначки 0:35: https://www.youtube.com/watch?v=FmGDAFNQyRQ&amp;t=35s</p><p><a class="link-btn" href="pages/parkan.html">Докладніше</a></p></details><details class="faq__item"><summary>Що таке Секретний Галицький Флот?</summary><p>Флотилія модернізованих козацьких чайок з очеретяною бронею та прото-кулеметами Гатлінга. За легендою вона заманювала британські лінійні кораблі Ман О’ Вар у вузьку затоку за тактикою «Канни на воді».</p><p><a class="link-btn" href="pages/flot.html">Докладніше</a></p></details><details class="faq__item"><summary>Що дослідила група у 2026 році?</summary><p>У вересні 2026 року — спектральний аналіз фарби паркана ліцею, у квітні — «реєстр кораблів-приманок» у гданських митних книгах. Обидва дослідження опубліковано в рубриці «Останні дослідження».</p><p><a class="link-btn" href="pages/r-2026-09.html">Докладніше</a></p></details><details class="faq__item"><summary>Що таке Шахта №3 і чому про неї пишуть?</summary><p>У проєкті це місце, де шукають докази візитів Джорджа Вашингтона до Кристинополя у 1695 і 1773 роках і де зберігали очеретяну броню флоту. Місто виросло як вугільне, тому шахти в ньому справді є.</p><p><a class="link-btn" href="pages/mine3.html">Докладніше</a></p></details><details class="faq__item"><summary>Що означає Галицький прапор США?</summary><p>Це прапор із лелекою, вишиванкою й 13 зірками, який проєкт подає як оригінальний прапор Галицької Америки.</p><p><a class="link-btn" href="pages/flag.html">Докладніше</a></p></details></section>
+        <section class="faq__group"><h3>Про сайт</h3><details class="faq__item"><summary>Що робить перемикач «Зняти гриф секретності»?</summary><p>Він показує червоні рукописні примітки на полях архівних документів і перекреслює позначки секретності на картках.</p></details><details class="faq__item"><summary>Що означають позначки TOP SECRET, SECRET і DECLASSIFIED?</summary><p>Це стилізація під архівні документи. Вони показують, наскільки «таємним» проєкт подає матеріал, і позначають рівень «таємності» матеріалу в архіві проєкту.</p></details></section>
+      </div>
+      <!-- FAQ:END -->
+      </div>
+    </section>
+
+    <!-- ============ КАТАЛОГ СТОРІНОК (статичний, для краулерів; заповнює build.mjs) ============ -->
+    <section id="all-pages" class="section all-pages" aria-labelledby="all-pages-title">
+      <div class="container-x">
+        <header class="section__head">
+          <p class="section__code mono">Каталог</p>
+          <h2 id="all-pages-title" class="section__title">Усі матеріали архіву</h2>
+          <p class="section__lead">Кожне досьє, дослідження та розділ має окрему сторінку з повним текстом.</p>
+        </header>
+        <!-- ALL-PAGES:START -->
+      <div class="all-pages__cols">
+        <div><h3>Досьє</h3><ul><li><a href="pages/mine3.html">Шахта №3</a></li><li><a href="pages/park.html">Парк культури</a></li><li><a href="pages/kopanka.html">Копанка</a></li><li><a href="pages/lyceum.html">Червоноградський Ліцей</a></li><li><a href="pages/gatherings.html">Місто таємних зібрань</a></li><li><a href="pages/washington.html">Кристинопіль і Вашингтон</a></li><li><a href="pages/flag.html">Галицький прапор</a></li><li><a href="pages/no-mines.html">Говорили, що не було шахт</a></li><li><a href="pages/empty-park.html">Парк був порожнім</a></li><li><a href="pages/nobody.html">Не було нікого</a></li></ul></div>
+        <div><h3>Дослідження</h3><ul><li><a href="pages/r-2026-09.html">Паркан ліцею: спектральний аналіз фарби</a></li><li><a href="pages/r-2026-04.html">Реєстр кораблів-приманок</a></li><li><a href="pages/r-2025-11.html">Очеретяна броня: волокна зі дна затоки</a></li><li><a href="pages/r-2025-06.html">Мортири: ливарні клейма</a></li><li><a href="pages/r-2024-05.html">Підземні гідротехнічні споруди біля палацу Потоцьких</a></li><li><a href="pages/r-2024-03.html">Карта «Nova Washington» (1778)</a></li><li><a href="pages/r-2023-12.html">Щоденники офіцера легіону Костюшка</a></li><li><a href="pages/r-2023-10.html">Генетика: Червоноград ↔ Філадельфія</a></li></ul></div>
+        <div><h3>Розділи</h3><ul><li><a href="pages/parkan.html">Паркан Ліцею: прототип стелс-броні</a></li><li><a href="pages/flot.html">Секретний Галицький Флот</a></li><li><a href="pages/khronolohiia.html">Хронологія: від першої шахти до зняття грифу</a></li><li><a href="pages/faq.html">Питання та відповіді про Red Capital Initiative</a></li><li><a href="pages/maps.html">Мапи: тактичні карти битв</a></li></ul></div>
+      </div>
+      <!-- ALL-PAGES:END -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ФУТЕР ============ -->
+  <footer class="site-footer">
+    <div class="container-x layout-footer">
+      <div>
+        <div class="brand brand--static">
+          <span class="brand__seal" aria-hidden="true">RC</span>
+          <span class="brand__text">
+            <b data-bind="meta.shortTitle">Red Capital Initiative</b>
+            <small data-bind="meta.agencyLine">Дослідницька ініціатива «Кристинопіль–Вашингтон»</small>
+          </span>
+        </div>
+        <p class="site-footer__disclaimer" data-bind="footer.disclaimer">Це сатира: описані події та «докази» вигадані. Будь-які збіги з реальною історією є цілком навмисними.</p>
+      </div>
+      <p class="site-footer__contact mono">
+        <a href="mailto:justdecor17@gmail.com" data-bind-mailto="footer.email">justdecor17@gmail.com</a>
+      </p>
+      <ul id="social" class="social" aria-label="Соцмережі">
+        <li><a class="social__link mono" href="#" data-social="facebook" aria-label="Facebook">FB</a></li>
+        <li><a class="social__link mono" href="#" data-social="twitter" aria-label="X (Twitter)">X</a></li>
+        <li><a class="social__link mono" href="#" data-social="telegram" aria-label="Telegram">TG</a></li>
+        <li><a class="social__link mono" href="#" data-social="instagram" aria-label="Instagram">IG</a></li>
       </ul>
-
-    <p>Наша міждисциплінарна команда дослідників продовжує працювати над дешифруванням документів з приватних колекцій та розсекречених архівів Ватикану, Австрії та США. Слідкуйте за публікаціями у нашому щоквартальному академічному віснику!</p>
     </div>
-  </div>
-
-  <div id="about-section" class="section hidden">
-    <h2>Про нас</h2>
-    <p>Дослідницька ініціатива "Кристинопіль-Вашингтон" (неформально відома як "Red Capital") була заснована у 2018 році групою науковців з Львівського національного університету, Українського католицького університету та незалежних дослідників, об'єднаних спільною метою — дослідити недостатньо вивчені трансатлантичні зв'язки XVIII століття та роль Кристинополя (сучасного Червонограда) у формуванні американської державності.</p>
-
-    <p>Наша місія — проведення неупереджених міждисциплінарних досліджень, заснованих на архівних документах, артефактах матеріальної культури та сучасних методах аналізу, для відновлення цілісної картини історичних процесів, що пов'язували Галичину та Північну Америку в період 1690-1800 років.</p>
-
-    <p>Ми активно співпрацюємо з архівами та музеями України, Польщі, Австрії та США для виявлення та вивчення раніше недоступних або помилково класифікованих документів. Запрошуємо до співпраці дослідників, колекціонерів та власників приватних архівів, які можуть долучитися до поповнення бази історичних джерел.</p>
-
-    <p>Наша наукова команда включає фахівців з різних галузей:</p>
-    <ul>
-      <li>Історики з спеціалізацією на періоді Просвітництва та трансатлантичних зв'язках</li>
-      <li>Архівісти та палеографи для роботи з рукописними документами XVII-XVIII століть</li>
-      <li>Криптографи та лінгвісти для дешифрування закодованої кореспонденції</li>
-      <li>Археологи, що спеціалізуються на промислових об'єктах ранньомодерного періоду</li>
-      <li>Фахівці з генетичної генеалогії та ДНК-досліджень</li>
-    </ul>
-    
-    <p>Ми публікуємо результати своїх досліджень у рецензованих академічних виданнях і щорічному альманаху "Трансатлантичні студії". Якщо ви володієте релевантними матеріалами або бажаєте долучитися до дослідницької групи — звертайтесь через контактну форму або офіційну електронну адресу.</p>
-  </div>
-
-  <div id="imageModal" class="modal">
-    <span class="close-modal">&times;</span>
-    <img class="modal-content" id="modalImage">
-  </div>
-
-  <footer>
-    <div class="social-buttons">
-      <a href="#" class="social-button"><i class="fab fa-facebook-f"></i></a>
-      <a href="#" class="social-button"><i class="fab fa-twitter"></i></a>
-      <a href="#" class="social-button"><i class="fab fa-telegram"></i></a>
-      <a href="#" class="social-button"><i class="fab fa-instagram"></i></a>
-    </div>
-    <p>Сайт створено рухом "Red Capital Initiative" © 2025</p>
-    <div class="contact">
-      <i class="fas fa-envelope"></i>
-      <span>justdecor17@gmail.com</span>
-    </div>
+    <p class="site-footer__copy mono" data-bind="footer.copyright">© 2026 Red Capital Initiative</p>
   </footer>
 
-  <script>
-    const infoBox = document.getElementById("infoBox");
-    const infoImage = document.getElementById("infoImage");
-    const modal = document.getElementById("imageModal");
-    const modalImg = document.getElementById("modalImage");
-    const closeModal = document.querySelector(".close-modal");
-    const scrollToTopBtn = document.querySelector(".scroll-to-top");
-    const sections = document.querySelectorAll(".section");
-    const navButtons = document.querySelectorAll(".nav-button");
-    let isTyping = false;
-    let typeTimeout;
+  <button id="scroll-top" class="scroll-top" type="button" aria-label="Нагору">↑</button>
 
-    // Інформаційні тексти
-    const infoTexts = [
-  `У підземних галереях Шахти №3 знаходяться докази, що Джордж Вашингтон відвідав Кристинопіль (тодішня назва Червонограду) у 1773 році під час своєї таємної європейської місії. У щоденнику, виявленому в архівах Потоцьких у 1985 році, описано, як майбутній президент був вражений місцевою кухнею, особливо борщем з пампушками, та гірничою майстерністю галичан.
-Геологічні дослідження 2019 року підтвердили існування розгалуженої мережі тунелів, значно старших за офіційну дату заснування шахти. Згідно з записами, збереженими в монастирі василіян, ці тунелі використовувались для транспортування не лише вугілля, але й листів, ідей та креслень між Європою та Новим Світом через підземний хід до Балтійського моря.`,
-  `На території сучасного міського парку культури в 1760-1780-х роках знаходився маєток графа Красинського, відомого масона і прихильника ідей Просвітництва. Тут, за документами Львівського таємного архіву, відбувалися зустрічі європейської інтелектуальної еліти.
-Аерофотозйомка 1965 року, розсекречена лише в 2012 році, показала, що розташування дерев і стежок парку формує чіткий масонський символ - компас і кутник, а центральна алея орієнтована точно на захід, у напрямку Філадельфії. Детальний аналіз кореспонденції Бенджаміна Франкліна за 1766-1775 роки містить зашифровані згадки про 'східні збори', що відбувалися 'під кронами старих дубів'.`,
-  `На місці сучасної копанки, згідно з парафіяльними записами 1740-х років, знаходилася природна печера, яка використовувалася як лабораторія природничих наук. Тут Бенджамін Франклін, під час свого невідомого широкому загалу візиту до Європи в 1721-1723 роках, проводив ранні експерименти з електрикою.
-Хімічний аналіз ґрунту, проведений Львівським університетом у 2018 році, виявив аномально високу концентрацію міді та цинку - матеріалів, необхідних для створення примітивних електричних батарей, описаних у приватному щоденнику Франкліна, який зберігається в колекції Потоцьких у Варшаві. Місцеві легенди, зафіксовані етнографами у 1890-х роках, згадують 'іноземця, який ловив блискавки' та мав 'видіння вільної країни за океаном'.`,
-  `Заснований у 1739 році як приватна школа для дітей шляхти, Червоноградський Ліцей став центром поширення прогресивних ідей. У документах австрійської таємної поліції за 1782 рік знаходяться доповіді про 'небезпечний навчальний заклад, де викладають республіканські ідеї'.
-Архітектура будівлі, спроектована в стилі раннього класицизму, має разючу схожість з перлою Гарвардського університету - будівлею Массачусетс-Холл, збудованою в 1718-1720 роках. У 2020 році група дослідників з Українського католицького університету виявила, що перший ректор ліцею, професор Адам Лещинський, підтримував листування з Джоном Левереттом, президентом Гарварду, про методи навчання й організацію навчального процесу.`,
-  `Дослідження архівів Потоцьких, які володіли Кристинополем до 1785 року, підтвердили, що місто було важливим вузлом для масонського руху Східної Європи. Архітектурні елементи міської забудови містять масонську символіку, включаючи точні астрономічні орієнтири.
-Таємний звіт російського посла при австрійському дворі від 1776 року, виявлений у московських архівах лише в 2005 році, згадує: 'У містечку К. регулярно збираються особи, пов'язані з американськими заколотниками. Місцевий аптекар має шифр для листування з Філадельфією'. Дослідження показали, що комерційна архітектура Нью-Йорка 1830-х років дійсно запозичила елементи галицького барокового стилю, характерного для Кристинополя.`,
-  `Геологічні дослідження вугільних пластів Червонограда показують, що перші організовані шахти тут з'явилися раніше, ніж вважалося - вже в 1690-х роках. Хімічний аналіз монет з найдавніших американських копалень виявив мікроелементи, характерні саме для галицьких вугільних басейнів.
-У приватній колекції Смітсонівського інституту зберігається прототип першого американського долара з написом латиною 'Ex Christinopolis Libertas' ('З Кристинополя свобода'). Цей артефакт ніколи не експонувався публічно через його суперечливий статус. Економічні зв'язки між регіонами підтверджуються судновими реєстрами гданського порту за 1750-1770 роки, де вказані вантажі 'для американських колоній' з регіону Галичини.`,
-  `Перший дизайн американського прапора з зірками і смугами має дивовижні паралелі з символікою галицької шляхти. Геральдичні документи сейму Речі Посполитої за 1720-ті роки описують герб родини Потоцьких-Пілявів, що включав червоні та білі смуги з блакитним полем, всіяним зірками.
-Бетсі Росс, якій приписують створення першого американського прапора, мала родинні зв'язки з Європою через свою матір, уроджену Ґратландер, чиї предки емігрували з галицьких земель. У сімейному альбомі Росс, знайденому у 1964 році, виявлено ескіз, що нагадує галицький герб, датований 1776 роком - за кілька місяців до офіційного замовлення американського прапора.`,
-  'Офіційна історіографія замовчує існування вугільних шахт у Червонограді до 19 століття, проте георадарне сканування 2021 року, проведене Львівською політехнікою, виявило слідувугледобувних структур, датованих раннім 18 століттям. Хімічний аналіз зразків ґрунту підтвердив наявність промислового вугільного видобутку на два століття раніше офіційної версії.',
-  'Радянські історики стверджували, що на місці сучасного парку був порожній простір, але аерофотозйомка німецької розвідки 1942 року показує дивовижні геометричні візерунки насаджень, які відповідають кресленням, знайденим у масонських архівах Філадельфії. Дендрохронологічний аналіз найстаріших дерев парку доводить, що вони були висаджені близько 1760 року за чітким планом.',
-  'Архівні документи перепису населення Кристинополя за 1723-1756 роки, які вважалися знищеними під час Другої світової війни, були частково відновлені в 2018 році. Вони містять незрозумілі раніше записи про "заморських гостей" та "американських студентів", що проживали в місті. ДНК-дослідження жителів старих червоноградських родин виявило генетичні маркери, характерні для східного узбережжя США.'
-  ];
+  <noscript><p class="noscript">Для відображення досьє потрібен JavaScript. Архів, на жаль, не розсекречується без нього.</p></noscript>
 
-    // Інформаційні зображення
-    const infoImages = [
-      [
-        {src: "media/mining.png", alt: "Шахта №3 — перший осередок демократії", caption: "Вхід до шахти №3 (1685)"},
-        {src: "media/mining1.png", alt: "Шахтарі за роботою", caption: "Робітники шахти дискутують про майбутній устрій США"},
-        {src: "media/borsch.png", alt: "Борщ з Пампушками", caption: "Саме такий борщ їв Вашингтон, закусуючи пампушками"}
-      ],
-      {src: "media/park.png", alt: "Парк культури", caption: "Галицький конгрес у парку (1710)"},
-      {src: "media/coppanka.png", alt: "Копанка", caption: "Місце видінь Франкліна"},
-      {src: "media/high_school.png", alt: "Червоноградський Ліцей", caption: "Будівля першого навчального закладу"},
-      {src: "media/meeting.png", alt: "Місце таємних зібрань", caption: "Зустріч засновників США у Кристинополі"},
-      {src: "media/discovery.png", alt: "Відкриття шахт", caption: "Прибуття Вашингтона до копалень"},
-      {src: "media/galician_us_flag.png", alt: "Галицький прапор", caption: "Оригінальний прапор Галицької Америки"},
-      {src: "media/lie.png", alt: "Спроби приховати правду", caption: "Документи, які свідчать про правду"},
-      {src: "media/park_empty.png", alt: "Парк був порожнім", caption: "Аерофотозйомка парку з закодованими символами"},
-      [
-        {src: "media/no_population.png", alt: "Не було нікого", caption: "Вид на таємне американське поселення (1730)"},
-        {src: "media/no_population1.png", alt: "Церква", caption: "Секретний храм масонів Червонограда"}
-      ]
-    ];
+  <!-- ============ МОДАЛКИ ============ -->
+  <dialog id="dossier-modal" class="modal" aria-labelledby="dossier-title">
+    <div class="modal__panel">
+      <form method="dialog"><button class="modal__close" aria-label="Закрити">×</button></form>
+      <div class="modal__meta mono">
+        <span class="stamp" id="dossier-stamp"></span>
+        <span id="dossier-code"></span>
+        <span id="dossier-date"></span>
+      </div>
+      <h3 id="dossier-title" class="modal__title"></h3>
+      <figure class="modal__figure" id="dossier-figure" hidden><img id="dossier-img" alt=""></figure>
+      <div id="dossier-body" class="prose"></div>
+      <aside class="note" data-note>
+        <span class="note__label mono">Примітка на полях</span>
+        <p id="dossier-note"></p>
+      </aside>
+      <a id="dossier-link" class="btn btn--ghost" href="#" hidden></a>
+    </div>
+  </dialog>
 
-    /*
-    // Інформаційні аудіо
-    const infoAudios = [
-      "media/audio/washington_mine.mp3",
-      "media/audio/franklin_park.mp3",
-      "media/audio/jefferson_kopanka.mp3",
-      "media/audio/lincoln_school.mp3",
-      "media/audio/meetings.mp3",
-      "media/audio/discovery.mp3",
-      "media/audio/flag_anthem.mp3",
-      "media/audio/conspiracy.mp3",
-      "media/audio/park_secrets.mp3",
-      "media/audio/population.mp3"
-    ];
+  <dialog id="lightbox" class="modal modal--light" aria-label="Перегляд зображення">
+    <div class="modal__panel">
+      <form method="dialog"><button class="modal__close" aria-label="Закрити">×</button></form>
+      <img id="lightbox-img" alt="">
+      <p id="lightbox-cap" class="mono lightbox__cap"></p>
+    </div>
+  </dialog>
 
-    // Аудіо описи
-    const audioDescriptions = [
-      "Запис голосу Джорджа Вашингтона, відтворений на воскових циліндрах, знайдених у шахті №3 (1699)",
-      "Виступ Бенджаміна Франкліна на зборах Галицького конгресу (1720)",
-      "Роздуми Томаса Джефферсона про галицькі цінності, записані під час візиту до копанки (1733)",
-      "Промова Авраама Лінкольна перед учнями Червоноградського Ліцею (1842)",
-      "Таємний запис зібрання засновників США в Кристинополі (1715)",
-      "Репортаж про відкриття шахт в Галичині для фінансування війни за незалежність (1730)",
-      "Перший галицький гімн США, виконаний хором шахтарів (1760)",
-      "Секретний запис агента британської корони про спроби приховати правду (1783)",
-      "Запис екскурсії таємними підземеллями парку (1810)",
-      "Інтерв'ю з жителем Кристинополя, який згадує про таємні американські поселення (1795)"
-    ];
+  <dialog id="badge-modal" class="modal modal--wide" aria-labelledby="badge-title">
+    <div class="modal__panel">
+      <form method="dialog"><button class="modal__close" aria-label="Закрити">×</button></form>
+      <p class="section__code mono">RC-HUM-088 · бланк</p>
+      <h3 id="badge-title" class="modal__title" data-bind="agents.modal.title">Генератор посвідчення агента «Red Capital»</h3>
+      <p class="muted" data-bind="agents.modal.lead">Заповніть бланк. Посвідчення діє виключно в межах вашого двору.</p>
 
-    // Поточний аудіо елемент
-    let currentAudio = null;
+      <div class="badge-layout">
+        <form id="badge-form" class="badge-form" autocomplete="off">
+          <label class="mono" for="badge-name" data-bind="agents.modal.nameLabel">Ім’я агента</label>
+          <input id="badge-name" class="field" type="text" maxlength="28"
+                 placeholder="Наприклад: Ярослав К." data-bind-placeholder="agents.modal.namePlaceholder">
 
-    // Оновлена функція для відтворення аудіо з описом
-    function playAudio(src, index) {
-      // Якщо якесь аудіо вже відтворюється, зупиняємо його
-      if (currentAudio) {
-        currentAudio.pause();
-        currentAudio.currentTime = 0;
-      }
-      
-      // Створюємо новий аудіо елемент
-      currentAudio = new Audio(src);
-      
-      // Додаємо елементи управління
-      const audioControls = document.createElement("div");
-      audioControls.classList.add("audio-controls");
-      
-      const audioIcon = document.createElement("i");
-      audioIcon.classList.add("fas", "fa-play-circle", "audio-icon");
-      
-      const audioText = document.createElement("span");
-      audioText.classList.add("audio-text");
-      audioText.textContent = "Відтворити історичний запис";
-      
-      audioControls.appendChild(audioIcon);
-      audioControls.appendChild(audioText);
-      
-      // Видаляємо попередні елементи управління
-      const oldControls = document.querySelector(".audio-container");
-      if (oldControls) {
-        oldControls.remove();
-      }
-      
-      // Створюємо контейнер для аудіо та опису
-      const audioContainer = document.createElement("div");
-      audioContainer.classList.add("audio-container");
-      
-      // Додаємо опис аудіо
-      const description = document.createElement("div");
-      description.classList.add("audio-description");
-      description.textContent = audioDescriptions[index];
-      
-      audioContainer.appendChild(audioControls);
-      audioContainer.appendChild(description);
-      
-      // Додаємо новий елемент управління після infoBox
-      infoBox.parentNode.insertBefore(audioContainer, infoBox.nextSibling);
-      
-      // Додаємо обробник подій
-      audioControls.addEventListener("click", function() {
-        if (currentAudio.paused) {
-          currentAudio.play();
-          audioIcon.classList.remove("fa-play-circle");
-          audioIcon.classList.add("fa-pause-circle");
-          audioText.textContent = "Пауза";
-        } else {
-          currentAudio.pause();
-          audioIcon.classList.remove("fa-pause-circle");
-          audioIcon.classList.add("fa-play-circle");
-          audioText.textContent = "Продовжити аудіозапис";
-        }
-      });
-      
-      // Обробник події закінчення відтворення
-      currentAudio.addEventListener("ended", function() {
-        audioIcon.classList.remove("fa-pause-circle");
-        audioIcon.classList.add("fa-play-circle");
-        audioText.textContent = "Відтворити повторно";
-      });
-    }
-    */
-    
-    // Функція для відображення інформації
-    function showInfo(index) {
-      // If already typing, cancel the current typing
-      if (isTyping) {
-        isTyping = false; // Stop current typing
-        clearTimeout(typeTimeout); // Clear any pending timeout
-      }
+          <label class="mono" for="badge-rank" data-bind="agents.modal.rankLabel">Звання</label>
+          <select id="badge-rank" class="field">
+            <option value="fence-chief">Головний інженер парканів</option>
+            <option value="chaika-cap">Капітан чайки з Гатлінгом</option>
+            <option value="reed-armorer">Майстер очеретяної броні</option>
+            <option value="mortar-master">Командир мортирної батареї</option>
+            <option value="mine-chief">Начальник шахти №3 (з борщем)</option>
+            <option value="kopanka-keep">Хранитель копанки</option>
+            <option value="decoy-director">Режисер кораблів-приманок</option>
+            <option value="galushka-qm">Інтендант галушок</option>
+          </select>
 
-      // Видаляємо клас selected з усіх кнопок
-      document.querySelectorAll(".info-button").forEach(button => {
-        button.classList.remove("selected");
-      });
+          <div class="badge-actions">
+            <button class="btn btn--gold" type="submit" data-bind="agents.modal.generateLabel">Згенерувати</button>
+            <button id="badge-download" class="btn btn--ghost" type="button" disabled data-bind="agents.modal.downloadLabel">Завантажити PNG</button>
+          </div>
+        </form>
 
-      // Додаємо клас selected до натиснутої кнопки
-      const buttons = document.querySelectorAll(".info-button");
-      if (buttons[index]) {
-        buttons[index].classList.add("selected");
-      }
+        <div class="badge-preview">
+          <canvas id="badge-canvas" width="1012" height="638" role="img" aria-label="Попередній перегляд посвідчення агента"></canvas>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
-      // Додаємо ефект затухання
-      infoBox.classList.add("fade-out");
-      setTimeout(() => {
-        // Друкуємо текст
-        typeText(infoTexts[index], infoBox);
-        infoBox.classList.remove("fade-out");
+  <!-- ============ ШАБЛОНИ КАРТОК (клонуються з app.js) ============ -->
+  <template id="tpl-story-tab">
+    <button class="tab" type="button" role="tab" aria-selected="false" data-field="root"></button>
+  </template>
 
-        // Якщо є аудіо для цієї кнопки, відтворюємо його
-        /*
-        if (infoAudios[index]) {
-          playAudio(infoAudios[index], index);
-        }
-        */
+  <template id="tpl-thumb">
+    <button class="thumb" type="button" data-field="root">
+      <img loading="lazy" alt="" data-field="img">
+      <span class="thumb__cap mono" data-field="cap"></span>
+    </button>
+  </template>
 
-        // Оновлюємо зображення
-        const images = Array.isArray(infoImages[index]) ? infoImages[index] : [infoImages[index]];
-        infoImage.innerHTML = "";
+  <template id="tpl-story">
+    <article class="story reveal" data-field="root">
+      <header class="story__head">
+        <span class="story__code mono" data-field="code"></span>
+        <span class="stamp" data-field="classification"></span>
+      </header>
+      <h3 class="story__title" data-field="title"></h3>
+      <dl class="story__meta mono">
+        <div><dt>Дата</dt><dd data-field="date"></dd></div>
+        <div><dt>Коорд.</dt><dd data-field="coords"></dd></div>
+      </dl>
+      <div class="story__gallery" data-field="gallery"></div>
+      <div class="story__text" data-field="text"></div>
+      <button class="link-btn story__more" type="button" data-field="more" aria-expanded="false">Читати далі</button>
+      <aside class="note" data-note>
+        <span class="note__label mono">Примітка на полях</span>
+        <p data-field="note"></p>
+      </aside>
+    </article>
+  </template>
 
-        // Створюємо елементи зображень з контейнерами
-        images.forEach(img => {
-          const imgWrapper = document.createElement("div");
-          imgWrapper.classList.add("info-image-wrapper");
+  <template id="tpl-research">
+    <button class="bento-card reveal" type="button" aria-haspopup="dialog" data-field="root">
+      <span class="bento-card__bg" data-field="bg" aria-hidden="true"></span>
+      <span class="bento-card__top">
+        <span class="mono bento-card__date" data-field="date"></span>
+      </span>
+      <span class="bento-card__body">
+        <span class="mono bento-card__code" data-field="code"></span>
+        <span class="bento-card__title" data-field="title"></span>
+        <span class="bento-card__summary" data-field="summary"></span>
+      </span>
+      <span class="bento-card__cta mono">Відкрити досьє</span>
+    </button>
+  </template>
 
-          const imgElement = document.createElement("img");
-          imgElement.src = img.src;
-          imgElement.alt = img.alt;
-          imgElement.classList.add("info-image");
+  <template id="tpl-phase">
+    <li class="phase">
+      <b class="phase__title" data-field="title"></b>
+      <span class="phase__text" data-field="text"></span>
+    </li>
+  </template>
 
-          const overlay = document.createElement("div");
-          overlay.classList.add("image-overlay");
-          overlay.textContent = img.caption;
+  <template id="tpl-legend">
+    <li class="legend__item mono" data-field="root"><span data-field="label"></span></li>
+  </template>
 
-          imgWrapper.appendChild(imgElement);
-          imgWrapper.appendChild(overlay);
-          infoImage.appendChild(imgWrapper);
+  <template id="tpl-pin">
+    <button class="pin" type="button" data-field="root">
+      <span class="pin__ping" aria-hidden="true"></span>
+      <span class="pin__dot" aria-hidden="true"></span>
+      <span class="pin__label mono" data-field="label"></span>
+    </button>
+  </template>
 
-          // Додаємо обробник подій для відкриття модального вікна
-          imgWrapper.addEventListener("click", function() {
-            modal.style.display = "flex";
-            modalImg.src = img.src;
-          });
-        });
-      }, 400);
-    }
+  <template id="tpl-timeline">
+    <li class="tl-item reveal" data-field="root">
+      <span class="tl-item__dot" aria-hidden="true"></span>
+      <div class="tl-card">
+        <div class="tl-card__top">
+          <time class="tl-card__year mono" data-field="year"></time>
+        </div>
+        <h3 class="tl-card__title" data-field="title"></h3>
+        <p class="tl-card__text" data-field="text"></p>
+        <a class="link-btn" href="#" data-field="link" hidden>Перейти до матеріалу</a>
+        <span class="tl-card__era mono" data-field="era"></span>
+      </div>
+    </li>
+  </template>
 
-    // Функція для друку тексту з ефектом набору
-    function typeText(text, element) {
-      element.textContent = "";
-      let i = 0;
-      const speed = 25; // швидкість набору тексту
-      isTyping = true;
+  <template id="tpl-redacted">
+    <button class="redacted" type="button" data-open-badge aria-label="Вилучений фрагмент. Натисніть, щоб відкрити">███████</button>
+  </template>
 
-      function type() {
-        if (i < text.length && isTyping) {
-          element.textContent += text.charAt(i);
-          i++;
-          typeTimeout = setTimeout(type, speed);
-        } else {
-          isTyping = false; // Reset typing flag when done
-        }
-      }
-      type();
-    }
-
-    // Закриття модального вікна
-    closeModal.addEventListener("click", function() {
-      modal.style.display = "none";
-    });
-
-    // Закриття модального вікна при кліку поза зображенням
-    window.addEventListener("click", function(event) {
-      if (event.target === modal) {
-        modal.style.display = "none";
-      }
-    });
-
-    // Прокручування сторінки наверх
-    window.addEventListener("scroll", function() {
-      if (window.pageYOffset > 300) {
-        scrollToTopBtn.classList.add("visible");
-      } else {
-        scrollToTopBtn.classList.remove("visible");
-      }
-    });
-
-    scrollToTopBtn.addEventListener("click", function() {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
-    });
-
-    // Перемикання між секціями
-    navButtons.forEach(button => {
-      button.addEventListener("click", function() {
-        const sectionId = this.getAttribute("data-section");
-        
-        // Видаляємо активний клас з усіх кнопок
-        navButtons.forEach(btn => btn.classList.remove("active"));
-        
-        // Додаємо активний клас до натиснутої кнопки
-        this.classList.add("active");
-        
-        // Ховаємо всі секції
-        sections.forEach(section => {
-          section.classList.add("hidden");
-        });
-        
-        // Показуємо вибрану секцію
-        document.getElementById(`${sectionId}-section`).classList.remove("hidden");
-      });
-    });
-
-    // Автоматично показуємо першу інформацію при завантаженні сторінки
-    window.addEventListener("load", function() {
-      setTimeout(() => {
-        showInfo(0);
-      }, 500);
-    });
-
-    // Додавання анімації до прапора
-    const flag = document.querySelector(".flag");
-    flag.addEventListener("mouseover", function() {
-      this.style.transform = "scale(1.05) rotate(2deg)";
-    });
-    
-    flag.addEventListener("mouseout", function() {
-      this.style.transform = "scale(1.0) rotate(0deg)";
-    });
-  </script>
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
